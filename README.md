@@ -44,4 +44,4 @@ Docker · Git · GitHub
 
 Available for freelance web development and product work.
 
-[Portfolio](https://williamferrant-dev.vercel.app) · [GitHub](https://github.com/WilliamFerrant)
+[Portfolio](https://www.itswill.io/) · [Linkedin](https://www.linkedin.com/in/williamferrant/)
